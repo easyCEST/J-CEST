@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+data/*
+!data/.gitkeep
+!data/train/
+!data/test/
+data/train/*
+data/test/*
+!data/train/.gitkeep
+!data/test/.gitkeep
+
+checkpoint/*
+!checkpoint/.gitkeep
